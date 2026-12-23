@@ -1,0 +1,4 @@
+Afacad Flux and Inter are licensed under the SIL Open Font License, Version 1.1.
+https://openfontlicense.org
+Afacad Flux: https://github.com/Dicotype/Afacad
+Inter: https://github.com/rsms/inter
